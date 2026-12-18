@@ -1,0 +1,6 @@
+/target
+/src-tauri/gen
+*.kondata-tmp
+*_clean.*
+!core/tests/fixtures/*
+.DS_Store

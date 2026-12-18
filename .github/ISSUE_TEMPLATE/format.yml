@@ -1,0 +1,15 @@
+name: Support a new file type
+description: Ask for a format that isn't handled yet
+body:
+  - type: input
+    id: format
+    attributes:
+      label: Format
+      placeholder: "e.g. HEIC, MKV, FLAC"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Where you run into it
+      description: Which device or program makes these files, and what metadata they carry.

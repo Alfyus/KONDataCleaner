@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KONdata cleaner</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="bar">
+    <div class="brand">
+      <span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span>KONdata cleaner</span>
+    </div>
+    <div class="bar-actions">
+      <button class="quiet" id="open-settings" data-t="settings"></button>
+      <button class="quiet" id="add-folder" data-t="addFolder"></button>
+      <button id="add-files" data-t="addFiles"></button>
+    </div>
+  </header>
+
+  <main id="empty" class="empty">
+    <div class="pitch">
+      <h1 data-t="pitch"></h1>
+      <p data-t="pitchSub"></p>
+      <p class="formats">JPEG, PNG, WebP, MP4, MOV, M4A, MP3, PDF, DOCX, XLSX, PPTX, ODT, ODS, ODP</p>
+    </div>
+    <figure class="sample" aria-hidden="true">
+      <div class="sample-file">IMG_20250814_194207.jpg</div>
+      <dl>
+        <dt data-t="g_location"></dt><dd><mark>38.08319, 13.59939</mark></dd>
+        <dt data-t="g_device"></dt><dd><mark>Pixel 10 Pro</mark></dd>
+        <dt data-t="g_dates"></dt><dd><span class="bar-black">2025-08-14 19:42</span></dd>
+        <dt data-t="g_author"></dt><dd><span class="bar-black">Mario Rossi</span></dd>
+      </dl>
+    </figure>
+  </main>
+
+  <main id="work" class="work" hidden>
+    <nav class="list" id="list" aria-label="Files"></nav>
+    <section class="detail" id="detail" aria-live="polite"></section>
+  </main>
+
+  <footer class="foot" id="foot" hidden>
+    <label class="check">
+      <input type="checkbox" id="overwrite">
+      <span data-t="overwrite"></span>
+    </label>
+    <span class="status" id="status"></span>
+    <button class="quiet" id="clear" data-t="clear"></button>
+    <button class="primary" id="clean"></button>
+  </footer>
+
+  <dialog class="settings" id="settings">
+    <h2 data-t="settings"></h2>
+    <fieldset>
+      <legend data-t="language"></legend>
+      <div class="seg">
+        <label><input type="radio" name="lang" value="en"><span>English</span></label>
+        <label><input type="radio" name="lang" value="it"><span>Italiano</span></label>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend data-t="theme"></legend>
+      <div class="seg">
+        <label><input type="radio" name="theme" value="light"><span data-t="light"></span></label>
+        <label><input type="radio" name="theme" value="dark"><span data-t="dark"></span></label>
+      </div>
+    </fieldset>
+    <form method="dialog"><button class="primary" data-t="done"></button></form>
+  </dialog>
+
+  <div class="drop" id="drop" hidden><p data-t="dropHere"></p></div>
+</body>
+</html>

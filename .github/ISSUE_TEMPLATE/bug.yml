@@ -1,0 +1,25 @@
+name: Something went wrong
+description: A file wasn't cleaned, came out broken, or the app misbehaved
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, what you got instead.
+    validations:
+      required: true
+  - type: input
+    id: file
+    attributes:
+      label: File type and where it came from
+      placeholder: "e.g. JPEG from a Pixel 9, DOCX saved by Word 2021"
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: System and app version
+      placeholder: "e.g. Windows 11, KONdata cleaner 0.1.0"
+  - type: markdown
+    attributes:
+      value: Please don't attach files that contain private data. If a sample is needed, make one that shows the same problem.
